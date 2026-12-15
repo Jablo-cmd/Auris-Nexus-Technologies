@@ -58,7 +58,7 @@ Each case study states the project's status and whether it is an Auris Nexus pro
 - [Funda360 school management platform](https://aurisnexus.co.za/case-studies/funda360-school-management-platform.html): Auris Nexus product, in production
 - [LOGIOS OS logistics operations platform](https://aurisnexus.co.za/case-studies/logios-logistics-operations-platform.html): Auris Nexus product, fully developed and currently in pilot
 - [Sebetsa workforce and operations platform](https://aurisnexus.co.za/case-studies/sebetsa-workforce-operations-platform.html): client project, delivered and in use
-- [Noordwyk Dental DPMS](https://aurisnexus.co.za/work/custom-software/noordwyk-dental-dpms/): client project, dental practice management system for four Gauteng practices, core modules built, not yet live with patient data
+- [Nexus dental practice management system](https://aurisnexus.co.za/work/custom-software/nexus-dpms/): client project, dental practice management system for four Gauteng practices, core modules built, not yet live with patient data
 - [Trade Command trading operations console](https://aurisnexus.co.za/case-studies/trade-command-trading-operations-console.html): client project, built and tested
 - [Piano Nuggets piano lessons website](https://aurisnexus.co.za/case-studies/piano-nuggets-music-lessons-website.html): client project, live at https://piano-nuggets.aurisnexus.co.za/
 - [Fresh Wind Music recording studio website](https://aurisnexus.co.za/case-studies/fresh-wind-music-recording-studio-website.html): client project, live at https://freshwindmusic.aurisnexus.co.za/
